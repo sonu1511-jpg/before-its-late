@@ -1,0 +1,159 @@
+
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Before It’s Late – Relationship Admin Intake</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f4ef;
+      color: #333;
+      padding: 20px;
+    }
+    .container {
+      max-width: 640px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+    p.desc {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+    input, textarea, select {
+      width: 100%;
+      margin-top: 6px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+    }
+    .checkbox-group {
+      margin-top: 8px;
+    }
+    .checkbox-group label {
+      font-weight: normal;
+      display: block;
+      margin-top: 6px;
+    }
+    .consent {
+      margin-top: 20px;
+      font-size: 13px;
+    }
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background: #2f2f2f;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #000;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Before It’s Late</h1>
+    <p class="desc">
+      This form helps manage your relationship reminders accurately.<br><br>
+      This is a reminder & administrative support service only.
+      No advice, counselling, or emotional guidance is provided.
+      All information is kept private.
+    </p><form>
+  <label>Preferred Name</label>
+  <input type="text" placeholder="Your name" required />
+
+  <label>WhatsApp Number</label>
+  <input type="tel" placeholder="+91 XXXXX XXXXX" required />
+
+  <label>Time Zone</label>
+  <input type="text" value="IST" />
+
+  <label>Selected Package</label>
+  <select required>
+    <option value="">Select one</option>
+    <option>Lite – ₹399</option>
+    <option>Standard – ₹799</option>
+    <option>Premium – ₹1,499</option>
+  </select>
+
+  <label>Important Dates</label>
+  <textarea rows="4" placeholder="Example:
+
+12 Feb – Birthday 20 Aug – Anniversary"></textarea>
+
+<label>How early should reminders be sent?</label>
+  <div class="checkbox-group">
+    <label><input type="checkbox" /> 5 days before</label>
+    <label><input type="checkbox" /> 3 days before</label>
+    <label><input type="checkbox" /> 1 day before</label>
+    <label><input type="checkbox" /> Same day only</label>
+  </div>
+
+  <label>Preferred Reminder Time</label>
+  <input type="text" placeholder="Example: 9 AM / 7 PM" />
+
+  <label>Message Style Preference</label>
+  <select>
+    <option>Very short</option>
+    <option>Neutral & polite</option>
+    <option>Warm but simple</option>
+  </select>
+
+  <label>Do-Not-Message Time</label>
+  <input type="text" placeholder="Example: After 10 PM" />
+
+  <label>Do you want neutral message drafts?</label>
+  <select>
+    <option>No</option>
+    <option>Yes</option>
+  </select>
+
+  <label>Notes / Special Instructions (Optional)</label>
+  <textarea rows="3" placeholder="Any preferences or restrictions"></textarea>
+
+  <div class="consent">
+    <label>
+      <input type="checkbox" required />
+      I understand this service provides reminders and administrative support only.
+      No advice, counselling, or judgement is involved.
+    </label>
+  </div>
+
+  <button type="submit">Submit</button>
+</form>
+
+<footer>
+  Before It’s Late • Private & Discreet
+</footer>
+
+  </div>
+</body>
+</html>
